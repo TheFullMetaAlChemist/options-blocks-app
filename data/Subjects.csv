@@ -1,0 +1,8 @@
+Code,Name,Level,Blockable,MinClass,MaxClass,MaxGroups,Priority,CountsAs,IsCore
+CHE,Chemistry,GCSE,TRUE,8,22,2,1,1,FALSE
+PHY,Physics,GCSE,TRUE,8,22,2,1,1,FALSE
+BIO,Biology,GCSE,TRUE,8,22,2,1,1,FALSE
+HIS,History,GCSE,TRUE,8,24,2,0,1,FALSE
+GEO,Geography,GCSE,TRUE,8,24,2,0,1,FALSE
+ART,Art,GCSE,TRUE,6,20,1,0,1,FALSE
+MUS,Music,GCSE,TRUE,6,18,1,0,1,FALSE

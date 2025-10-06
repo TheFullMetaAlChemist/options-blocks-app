@@ -1,0 +1,5 @@
+TeacherID,BlockA,BlockB,BlockC,BlockD,BlockE
+T01,1,1,1,0,1
+T02,1,0,1,1,1
+T03,1,1,1,1,1
+T04,0,1,1,0,1

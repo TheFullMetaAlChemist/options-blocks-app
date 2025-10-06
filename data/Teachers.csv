@@ -1,0 +1,5 @@
+TeacherID,Name,SubjectsCSV,FTE,MaxGroups
+T01,Mr Smith,"CHE,BIO",1.0,3
+T02,Ms Davis,"PHY,CHE",0.8,2
+T03,Dr Patel,"HIS,GEO",1.0,3
+T04,Ms Green,"ART,MUS",0.6,2

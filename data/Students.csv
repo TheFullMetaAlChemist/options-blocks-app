@@ -1,0 +1,6 @@
+StudentID,FirstName,LastName,Year,Pathway,SENDFlag,BoardingDay
+S001,Aidan,Brook,Y10,EBacc,false,Day
+S002,Bella,Chen,Y10,Standard,false,Boarder
+S003,Cory,Dunn,Y10,Triple,true,Day
+S004,Dina,Evans,Y10,Standard,false,Day
+S005,Evan,Ford,Y10,EBacc,false,Day
